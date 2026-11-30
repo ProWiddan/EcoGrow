@@ -43,7 +43,7 @@ Get an insight into the EcoGrow setup with our detailed schematic layout. For co
 
 Below is the final assembly of EcoGrow and a live demonstration of the system operating autonomously.
 
-![EcoGrow Final Product](./assets/final_product.jpg)
+![EcoGrow Final Product](./assets/final_product.png)
 
 **System Demonstration**
 <br>
