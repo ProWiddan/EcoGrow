@@ -2,11 +2,11 @@
 
 Welcome to EcoGrow, the next-generation smart greenhouse designed to empower plant growth through precision automation, monitoring, and sustainable solar energy. This cutting-edge system not only fosters the perfect environment for plants but also ensures off-grid autonomy for enthusiasts and gardeners.
 
-## Project Overview 🌱
+## Project Overview 
 
 EcoGrow is engineered to create an optimal environment for plant growth, utilizing advanced sensors and actuators to regulate climate and hydration—powered entirely by a solar energy loop. A standout feature is its ability to autonomously manage its power reserves and protect its hardware (like halting the pump if the reservoir is empty), ensuring an efficient, hands-off growing experience.
 
-## Core Features 🌟
+## Core Features 
 
 *   **Solar-Powered Autonomy:** Integrated Samsung charging board and 18650 battery circuit powered by a solar panel for off-grid continuous operation.
 *   **Automated Climate Control:** Dynamic tracking of ambient temperature, triggering a 12V exhaust fan when thermal thresholds are exceeded.
@@ -14,7 +14,7 @@ EcoGrow is engineered to create an optimal environment for plant growth, utilizi
 *   **Hardware Safety Protocols:** Integrated water level sensor ensures the pump is deactivated if the reservoir is empty, preventing motor burnout.
 *   **Low-Power Operation:** Optimized codebase ensuring efficient power management for continuous greenhouse operations.
 
-## Enhanced Hardware Suite 🛠️
+## Enhanced Hardware Suite 
 
 *   **ESP32 Microcontroller:** The powerhouse of EcoGrow, orchestrating all tasks seamlessly.
 *   **Power & Battery Circuit:** Solar Panel, Samsung charging board, and 18650 Li-ion Battery for robust off-grid energy.
@@ -25,7 +25,7 @@ EcoGrow is engineered to create an optimal environment for plant growth, utilizi
 *   **12V Ventilation Fan:** A breath of fresh air to simulate natural conditions and regulate heat.
 *   **Dual Relay Modules:** The digital switchboard for safely controlling the high-current water pump and cooling fan.
 
-## Design and Schematics 🔌
+## Design and Schematics 
 
 **Overview of EcoGrow Schematics**
 
@@ -39,7 +39,7 @@ Get an insight into the EcoGrow setup with our detailed schematic layout. For co
 <br>
 <audio src="./assets/audio_explanation.mp3" controls="controls"></audio>
 
-## EcoGrow in Action 📸
+## EcoGrow in Action 
 
 Below is the final assembly of EcoGrow and a live demonstration of the system operating autonomously.
 
@@ -49,7 +49,7 @@ Below is the final assembly of EcoGrow and a live demonstration of the system op
 <br>
 <video src="./assets/webpage_demo.mp4" controls="controls" style="max-width: 100%;"></video>
 
-## Quickstart Guide 🚀
+## Quickstart Guide 
 
 Begin your EcoGrow journey with these simple steps:
 
@@ -58,7 +58,7 @@ Begin your EcoGrow journey with these simple steps:
 3.  **Code Deployment:** Find your way to the `/src` directory, where the `EcoGrow.ino` source code resides. Deploy this code onto your ESP32 microcontroller using the Arduino IDE. 
 4.  **Smart Greenhouse Activation:** Double-check all connections and configurations. Place the solar panel in direct sunlight to initialize the battery charging loop, and power on your ESP32 to activate your smart greenhouse system.
 
-## Team 👥
+## Team 
 
 *   **Sujayram Prasad** - Lead Programmer, Hardware Integration & Architecture
 *   **Advita Vaibhav Bhosale** - System Design & Emotional Support
